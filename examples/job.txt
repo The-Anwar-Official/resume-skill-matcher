@@ -1,0 +1,1 @@
+Entry-level developer: Java, Python, SQL, Git, REST API, testing and Docker.
